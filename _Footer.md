@@ -1,0 +1,2 @@
+Domicile is a web application that is aimed at providing homes for people mostly students at campus. The student can choose to share the rooms due to the changing economy or else have their own rooms. The web app solves the issue of inadequate funds to get a better room in a nice environment by providing the shared rooms. The app will also be able to manage the stay of the roommates to ensure harmony and safety of its customers. 
+[One pager for Domicile.odt](https://github.com/Wainainajoyce/Software-dev/files/12451710/One.pager.for.Domicile.odt)
